@@ -1,0 +1,18 @@
+{
+  "name": "سوريا تُبنى من جديد",
+  "short_name": "سوريا تُبنى",
+  "description": "منصة لربط أصحاب العمل والمحلات والورشات في سوريا بالعمال وأصحاب المهن",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF6F0",
+  "theme_color": "#064E3B",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "https://flaticon.com",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
